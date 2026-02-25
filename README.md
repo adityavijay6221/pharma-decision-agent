@@ -49,4 +49,4 @@ User → Agent → Tools → Reasoning → Recommendation
 ## Future Improvements
 - Forecasting models
 - Real-time data integration
-- Multi-agent workflow
+
