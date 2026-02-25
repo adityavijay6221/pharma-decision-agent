@@ -1,0 +1,9 @@
+1. One concept that influenced my approach was tool-augmented reasoning (ReAct-style agents). 
+Instead of relying on a single prompt, I designed the system so the LLM could call deterministic tools for structured analytics, risk evaluation and retrieval. 
+This allowed the model to combine quantitative signals with retrieved context(qualitative) before generating a recommendation.
+
+2. One key improvement I would make is integrating a demand forecasting tool. 
+Currently, the system relies on historical sales, growth, and stock signals to compute a demand score, which makes the recommendations reactive. 
+With more time, I would train a time-series forecasting model—such as XGBoost—on historical SKU sales to predict next-month demand.
+I would expose those predictions as a new forecasting tool that the agent can call.
+By this I will have Historical Data + Forecast Tool + RAG context ------> More grounded and Proactive Recommendation.
