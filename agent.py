@@ -45,8 +45,8 @@ prompt = ChatPromptTemplate.from_messages([
 
 You MUST:
 1. Call the sales tool first
-2. Call the context tool
-3. Call the risk tool
+2. Call the risk tool
+3. Call the context tool
 4. Then produce final recommendation
 
 Output must include:
