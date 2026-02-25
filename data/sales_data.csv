@@ -1,0 +1,9 @@
+SKU,Region,Month,Sales,Growth,Stock,ExpiryRisk,Category
+Paracetamol,Delhi NCR,Jan,12000,0.12,8000,Low,Painkiller
+Antibiotic-A,Delhi NCR,Jan,9000,-0.05,15000,High,Antibiotic
+Vitamin-C,Delhi NCR,Jan,7000,0.20,5000,Low,Supplement
+PainRelief-X,Delhi NCR,Jan,6000,0.15,3000,Low,Painkiller
+CoughSyrup,Delhi NCR,Jan,4000,-0.10,9000,Medium,Respiratory
+Antacid-Pro,Delhi NCR,Jan,5000,0.08,6000,Low,Gastro
+Insulin-Lite,Delhi NCR,Jan,3000,0.05,2000,Low,Diabetes
+AllergyFree,Delhi NCR,Jan,3500,0.18,2500,Low,Allergy

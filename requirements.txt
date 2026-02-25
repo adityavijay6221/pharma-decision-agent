@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+faiss-cpu
+langchain-core
+langchain-community
+python-dotenv
+pandas
+langchain-classic
+streamlit
